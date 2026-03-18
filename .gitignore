@@ -1,0 +1,14 @@
+node_modules
+node_modules/
+build/
+*.zip
+*.log
+lib-cov
+coverage
+cache
+.cache
+.env
+env
+__pycache__
+.pytest_cache
+output/
